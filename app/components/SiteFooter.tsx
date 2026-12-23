@@ -18,7 +18,7 @@ export function SiteFooter() {
           </p>
         </div>
         <a
-          href="https://www.sarathg.me"
+          href="https://sarathg.me"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex flex-none items-center gap-1.5 rounded-lg bg-ink px-4 py-2 text-sm font-semibold text-paper shadow-card transition-all duration-150 ease-standard hover:bg-ink/90 hover:shadow-card-hover active:scale-[0.97]"

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Interview Prep — GetHired | Sarath G",
   description:
     "Real, sourced entry-level cybersecurity interview questions for your track, plus shared behavioral questions — from published guides, not AI-generated.",
+  alternates: { canonical: "/interview-prep" },
 };
 
 export default function InterviewPrepPage() {

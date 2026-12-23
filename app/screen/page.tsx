@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "CV Screener — GetHired | Sarath G",
   description:
     "Screen your CV against real entry-level cybersecurity job postings for your track, get a match score, and see what recruiters are actually asking for.",
+  alternates: { canonical: "/screen" },
 };
 
 export default function ScreenPage() {
