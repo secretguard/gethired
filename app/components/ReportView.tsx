@@ -22,7 +22,7 @@ export function ReportView({
       <PracticalAssessment screeningId={resultId} recommendations={recommendations} />
       <div className="w-full rounded-2xl bg-paper p-5 shadow-card">
         <p className="font-mono text-[11px] font-medium uppercase tracking-[0.15em] text-slate/70">1:1 Mentorship</p>
-        <h3 className="mb-1 mt-1.5 font-display font-semibold text-ink">Want a human to review this?</h3>
+        <h3 className="mb-1 mt-1.5 font-display font-semibold text-ink">Want to talk it through with me?</h3>
         <p className="mb-4 text-sm text-slate">
           This report is rule-based. In a free 15-minute call, Sarath can tell you what to learn
           next on your own, and whether 1:1 mentorship is worth it for you.
