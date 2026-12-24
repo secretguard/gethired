@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Quick Knowledge Check — GetHired | Sarath G",
   description:
     "A fast, rule-based multiple-choice self-check across the same cybersecurity skill categories as the CV screener and practical assessment.",
+  alternates: { canonical: "/quiz" },
 };
 
 export default function QuizPage() {

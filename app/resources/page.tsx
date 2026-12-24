@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Resource Library — GetHired | Sarath G",
   description:
     "Curated, genuinely free cybersecurity resources — documentation, practice platforms, courses, and cheat sheets — filterable by your specific skill gaps.",
+  alternates: { canonical: "/resources" },
 };
 
 export default function ResourceLibraryPage() {
